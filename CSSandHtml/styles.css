@@ -1,0 +1,56 @@
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY = full screen + centering system */
+body {
+    height: 100vh; /* full screen height */
+
+    display: flex;              /* turn body into flex container */
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+    
+    background-color: #0f172a;
+    font-family: Arial, sans-serif;
+}
+
+/* FORM BOX */
+.form {
+
+    background: #1e293b;
+
+    padding: 30px;              /* inside spacing */
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* TITLE */
+.form h2 {
+    text-align: center;
+    margin-bottom: 20px;        /* space below title */
+    color: white;
+}
+
+/* INPUT FIELDS */
+.form input {
+    width: 100%;                /* full width */
+    padding: 10px;              /* inside spacing */
+    margin-bottom: 15px;        /* space between inputs */
+    border: none;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+.form button {
+    width: 100%;
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
